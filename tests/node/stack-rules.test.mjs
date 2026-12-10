@@ -70,3 +70,12 @@ test("aucun flux GitHub ne publie vers WordPress", () => {
 test("la santé déclare WordPress non requis à l'exécution", () => {
   assert.match(read("src/app/api/health/route.ts"), /wordpressRequiredAtRuntime:\s*false/);
 });
+
+test("la pré-vérification refuse toute base qui n'est pas PostgreSQL", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const script = join(root, "scripts/postgres-migration/preflight.sh");
+  for (const [url, code] of [["", 2], ["mongodb://h/db", 3], ["mongodb+srv://h/db", 3], ["mysql://h/db", 3]]) {
+    const r = spawnSync("bash", [script], { env: { PATH: process.env.PATH, DATABASE_URL: url } });
+    assert.equal(r.status, code, `${url || "(vide)"} → ${r.status}`);
+  }
+});
