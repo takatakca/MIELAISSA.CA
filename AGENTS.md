@@ -26,7 +26,11 @@ Read docs/SOURCE_PARITY.md first. The owner rejected the amber/cream redesign. C
 7. Update the five documentation files as decisions/state change; report verified status and blockers.
 8. If interrupted, a future authorized session resumes from the handoff. No prompt can autonomously restart this session.
 
-## Production safety gate
+## Règles propriétaire — 2026-12 (Taktak) — prévalent sur tout ce qui suit
+
+Aucun achat. Aucun envoi externe sans le oui de Matt, item par item. LIVE seulement. **Aucun WordPress** : le workflow de déploiement WordPress a été retiré le 2026-12-10 et `wordpress/` est une référence historique en lecture seule. **MongoDB interdit — PostgreSQL sur Coolify seulement.** Le garde `tests/node/stack-rules.test.mjs` fait échouer la CI si ces règles sont enfreintes. Si un accès manque, noter le blocage dans docs/AGENT_HANDOFF.md et continuer sur le reste.
+
+## Production safety gate (historique — publication WordPress retirée)
 
 Deployment is opt-in; the deploy workflow must only run after main CI succeeds and when MIELAISSA_DEPLOY_ENABLED=true.
 Do not enable this flag without production SSH settings, confirmed WordPress root, restore/rollback capability and hosting operator authorization.

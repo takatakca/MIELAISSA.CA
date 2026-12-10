@@ -1,5 +1,6 @@
 # Work log
 
+- 2026-12-10 02:50 EST | Taktak | taktak/regles-postgres-sans-wordpress-20261210 | PR ouverte, CI à lire | Règles propriétaire appliquées : workflow de déploiement WordPress retiré, garde PostgreSQL-seulement / sans MongoDB / sans WordPress ajouté à npm test, relève dans les 5 docs | Bloqué : originaux du site (réseau), export WooCommerce, app + PostgreSQL Coolify, scope TAKATAK-V1
 - 2026-11-07 | Codex — ChatGPT Work | codex/sequential-release-20261107 | source prepared; CI/merge receipt pending | Sequentially reconcile KLEAN and optional transition notice, protect commerce requests, validate source and existing public notice | Verify PR/main PHP matrix and signed final receipt; WordPress migration remains blocked in #4
 
 2026-10-30 23:58 | Codex — assistant OpenAI | feat/node-storefront-20261030 → PR #3 | local tested / publication in progress | Capture fidèle v2 CSS/fonts/media/scripts + recursive CSS dependencies, unchanged bytes/hash manifest, missing dependencies and offline archive auditor | 9 tests pass + typecheck; inspect CI, leave signed Drive/GitHub handoff; live acquisition still blocked by source network access, no clone claimed.
