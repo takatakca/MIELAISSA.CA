@@ -1,3 +1,21 @@
+## 2026-12-12 14:15 EST — Taktak — Première capture d'origine retrouvée (partielle)
+
+**Source :** Drive partagé TAKATAK, fichier `Screenshot_2026-05-26_234537.667.jpg` (id `1K3da0MPoURtGk00XjQ-S0RTFa3EBgtQc`), déposé le 2026-12-11. Capture **mobile** de `mielaissa.ca` prise le 2026-05-26 à 23:45, version anglaise. L'image reste dans le Drive ; elle n'est pas copiée dans Git.
+
+**Éléments lus (par OCR du Drive, à confirmer visuellement avant de construire) :**
+- Barre du haut : « Restaurant | Point of Sale | Corporate Gifts », bouton « LOGIN », sélecteur « EN | FR ».
+- Catégories : Honeys, Care, Groceries, Home.
+- Bandeau : « Free Shipping | Eligible on purchase of CA$12… ». L'audit source dit CA$120+ ; l'OCR a sans doute coupé la fin.
+- Bannière : « Honey delivered to your home », bouton « ORDER NOW ».
+- Section « Featured Products » : produits Miel Aissa, dont Miel de jujubier, un gâteau au miel, Miel d'eucalyptus, un mélange et un produit en cire d'abeille. Ils concordent avec `content/catalogue.json` (Jujubier, Eucalyptus, Booster).
+- **Barre d'onglets mobile en bas : Home, Login, Games, History.** C'est un élément nouveau, absent de `content/source-audit/` ; il concorde avec la page historique `/en-ca/games/` et la fidélité `_miel_diamonds`.
+
+**Portée :** cette seule capture ne suffit pas pour un clone fidèle (pas de version bureau, ni de CSS, polices, médias originaux ou pages intérieures). Elle sert de **référence de contrôle** pour l'accueil mobile anglais. Aucune construction n'a été faite à partir d'elle. Le blocage principal reste la sauvegarde cPanel MochaHost (fichiers + base MySQL).
+
+Autres fichiers Miel Aissa déposés le 2026-12-11 dans le même Drive : captures de la campagne La Ruche (mai–juin 2026, financement participatif) et une facture MochaHost du domaine `mielaissa.ca` (émise le 2026-07-26, marquée « Unpaid » au moment de la capture). Ils sont consignés seulement : aucune action, aucun paiement.
+
+---
+
 ## 2026-10-30 23:58 — Codex — assistant OpenAI — Capture fidèle v2
 
 AVANT : relu la directive de fidélité, vérifié l’état du dépôt et l’accès réseau ; source toujours non autorisée dans cet exécuteur. Note préalable GitHub PR #3 et NOTEPAD Drive.

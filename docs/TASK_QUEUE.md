@@ -1,3 +1,25 @@
+## Relève courante — 2026-12-12 14:15 EST — Taktak (Claude, reprise)
+
+**Revérifié à la source (14:08–14:15 EST) :**
+- **PR #8 et PR #9 sont fusionnées**, pas par cette session : #8 le 2026-12-12 à 13:55 HNE (`c9ec4975`) et #9 à 13:56 HNE (`5d2b6b26`). La fusion a été faite par le compte `takatakca`. Les commentaires sont signés « ChatGPT » et « Taktak / ChatGPT » ; ils disent que Matt a donné l'autorité des fusions vertes « dans cette conversation » (une autre conversation). Cette session ne peut pas vérifier cette autorisation. Elle n'a rien fusionné et ne fusionne rien.
+- `main` = `9e5319ec` (deux commits de documentation après les fusions). CI sur `9e5319ec` : Node #49013633931, CI PHP/JS #49013633890 et santé publique #49013633877, **toutes SUCCESS**. En local sur `9e5319ec` : `npm test` 17/17, typecheck OK.
+- Site public : santé publique PASS (page Miel Aissa reconnaissable) ; c'est toujours l'avis de déménagement, pas une boutique.
+- Aucune autre PR ouverte, sauf #7 (docs, 2026-12-06, non touchée). Aucune issue nouvelle.
+- **Drive :** la sauvegarde cPanel et l'export WooCommerce sont **toujours absents**. Une **première capture d'origine** est apparue (accueil mobile anglais, 2026-05-26) ; elle est consignée dans `docs/SOURCE_PARITY.md`. C'est une référence partielle seulement.
+- Note : la relève ChatGPT ci-dessous dit le Drive `DISABLED_BY_ADMIN` dans son environnement. Dans cette session-ci, le Drive est lisible et accessible en écriture, et la note jumelle y est déposée.
+
+**Rien de fait qui demande Matt :** aucune fusion, aucun déploiement, aucune base, aucun paiement, aucun courriel, aucun envoi externe, aucun reset.
+
+**Blocages :**
+1. Sauvegarde cPanel MochaHost de mielaissa.ca (fichiers `wp-content` + base MySQL), à déposer en privé dans le Drive Miel Aissa → 6. Elle débloque le clone fidèle et la migration des données.
+2. Coolify : ressource PostgreSQL 16+ dédiée et application MIELAISSA (fiche prête dans `docs/COOLIFY_DEPLOY.md`) ; aucun accès agent.
+3. Paiement et identité TAKATAK-V1 : fermés tant que le catalogue réel n'est pas importé.
+4. Confirmation par Matt, à consigner, de l'autorisation des fusions du 2026-12-12 invoquée par l'autre agent.
+
+Signé : Taktak (Claude)
+
+---
+
 ## Relève courante — 2026-12-10 10:30 EST — Taktak (reprise)
 
 **Revérifié à la source (10:25–10:30 EST) :**
