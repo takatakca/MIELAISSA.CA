@@ -59,7 +59,9 @@ The CI workflow performs PHP syntax checks, shortcode smoke tests and packages t
 
 Activation alone **does not change public page content**.
 
-## Optional automatic SSH deployment
+## Optional automatic SSH deployment — RETIRÉ le 2026-12-10
+
+> Retiré par règle propriétaire (aucun WordPress ; PostgreSQL sur Coolify seulement). `.github/workflows/deploy.yml` n'existe plus ; la section ci-dessous est conservée comme historique. — Taktak
 
 .github/workflows/deploy.yml only runs its deploy job when GitHub Actions variable MIELAISSA_DEPLOY_ENABLED equals true. It updates only the dedicated plugin directory.
 
