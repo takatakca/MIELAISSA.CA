@@ -1,3 +1,23 @@
+## Relève courante — 2026-12-12 14:02 EST — ChatGPT
+
+**État vérifié après fusions :**
+- `main` = `2fc7fc80067d7139386084ec4ce273a70b4f5c27` (note documentaire post-fusion).
+- PR #8 fusionnée à `c9ec4975206f18b287980a711c111184bb138730`; PR #9 fusionnée à `5d2b6b269bb6ea9f8507306b26167e0e4b353023`.
+- Sur le HEAD main documentaire #2fc7, Node #49013295366 SUCCESS (npm test, typecheck, build et parcours navigateur); CI #49013295380 SUCCESS (PHP 7.4/8.2/8.3, JS et artefact ZIP); public-health #49013295523 SUCCESS. Ce dernier contrôle prouve seulement que la page répond avec un HTML reconnaissable.
+- `.github/workflows/deploy.yml` WordPress a été supprimé par PR #8; les workflows actifs restants sont `ci.yml`, `node.yml`, `public-health.yml`. Aucun chemin de déploiement WordPress ne reste dans les workflows.
+- PR #9 a livré `scripts/postgres-migration/inventory-wp-dump.mjs` (inventaire hors ligne, comptages seulement) et `preflight.sh` (PostgreSQL transaction READ ONLY; rejette toute autre base), plus les plans/docs. Aucun dump réel n'a été ouvert ni importé; aucune base cible n'a été créée.
+- `SITE_RELEASE_PUBLIC=false` reste le défaut documenté dans `.env.example`; checkout fermé/non configuré. Le site LIVE reste l'avis de déménagement statique — ce n'est pas une boutique restaurée.
+
+**Blocages d'acceptation / migration :**
+1. Sauvegarde complète MochaHost/cPanel (fichiers + export MySQL) toujours absente de la portée accessible. Elle est indispensable pour un clone fidèle et un inventaire réel avant toute migration.
+2. Google Drive est `DISABLED_BY_ADMIN` / `NOT_AVAILABLE`; aucune lecture/écriture/reconnexion Drive n'est disponible ici.
+3. Accès à l'application Coolify et à la ressource PostgreSQL 16+ non disponibles; aucun contrôleur/API/onglet authentifié exposé. Les secrets d'exécution restent à saisir par Matt lorsqu'il sera nécessaire.
+4. Pas de migration réelle, de déploiement Coolify, de checkout, d'achat ni d'activation de paiement. Ne pas inventer le schéma à partir du prototype rejeté ni exposer des données de la sauvegarde.
+
+Aucun email envoyé, aucun achat/paiement, aucun secret saisi, aucune donnée client, reset ou déconnexion.
+
+— ChatGPT, note de relève; pas signature cryptographique.
+
 ## Relève courante — 2026-12-10 10:30 EST — Taktak (reprise)
 
 **Revérifié à la source (10:25–10:30 EST) :**
