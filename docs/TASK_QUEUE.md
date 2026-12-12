@@ -1,3 +1,29 @@
+## Relève courante — 2026-12-10 10:30 EST — Taktak (reprise)
+
+**Revérifié à la source (10:25–10:30 EST) :**
+- `main` = `29b07134`, inchangé. PR #8 (`5297c525`) : ouverte, non fusionnée, fusionnable sans conflit (`clean`), CI Node + PHP vertes, **aucun commentaire, aucune revue, aucune décision de Matt**. PR #7 toujours ouverte, non touchée.
+- Santé publique LIVE : run #48462515861 du 2026-12-10 03:12 UTC = PASS (page Miel Aissa reconnaissable). Le contrôle du 2026-12-06 (ocarinaspa #47667226872, 6/6) montre que cette page est **l'avis de déménagement statique**.
+- Drive (dossier MAIN → Miel Aissa, recherche plein texte depuis le 2026-12-05) : **aucun fichier d'origine du site ni export WooCommerce n'est arrivé**. Seul ajout : la note de suivi Taktak du 2026-12-10 07:58.
+
+**Constat nouveau :** l'ancienne boutique WordPress n'est plus servie publiquement ; une capture réseau ne rapporterait que l'avis. Les originaux et les données doivent venir d'une **sauvegarde de l'hébergement d'origine (MochaHost, cPanel)**. Le blocage 1 et le blocage 2 deviennent donc une seule demande : la sauvegarde cPanel de mielaissa.ca (fichiers + base MySQL).
+
+**Préparé dans cette reprise (PR empilée sur #8, branche `taktak/preparation-postgres-coolify-20261210`), sans accord requis car rien n'est appliqué :**
+- `scripts/postgres-migration/inventory-wp-dump.mjs` : inventaire HORS LIGNE d'une sauvegarde SQL ; n'affiche que des comptes (tables, produits, variations, commandes, coupons, utilisateurs, comptes `_miel_diamonds`), jamais de valeur. Testé sur données synthétiques, test anti-fuite compris.
+- `scripts/postgres-migration/preflight.sh` : vérification en transaction READ ONLY de la base cible ; refuse toute URL non PostgreSQL ; masque l'URL. Testé contre un PostgreSQL 16 jetable (PASS) et pour les refus (vide, `mongodb://`, `mongodb+srv://`, `mysql://`), refus ajoutés à `npm test`.
+- `docs/POSTGRESQL_MIGRATION.md` (plan sans schéma inventé) et `docs/COOLIFY_DEPLOY.md` (fiche d'application : Dockerfile, port 3000, santé, variables, vérifications LIVE, interdits).
+- `.env.example` : ligne `DATABASE_URL` PostgreSQL commentée.
+- `npm test` 17/17, typecheck OK.
+
+**Blocages à jour :**
+1+2. **Sauvegarde cPanel MochaHost de mielaissa.ca** (fichiers `wp-content` + base MySQL), déposée en privé dans le Drive Miel Aissa → 6. Débloque le clone fidèle ET la migration des données.
+3. **Coolify** : ressource PostgreSQL 16+ dédiée + application MIELAISSA (fiche prête dans docs/COOLIFY_DEPLOY.md) ; aucun accès agent.
+4. **Paiement / identité TAKATAK-V1** : fermé (503) jusqu'au catalogue réel.
+5. **Accord de Matt** pour fusionner #8 puis cette PR.
+
+Signé : Taktak
+
+---
+
 ## Relève courante — 2026-12-10 02:50 EST — Taktak
 
 **Règles propriétaire en vigueur (Taktak) :** aucun achat ; aucun envoi externe sans le oui de Matt, item par item ; LIVE seulement (rien de déclaré « fait » sans preuve en production) ; **aucun WordPress** ; **MongoDB interdit — PostgreSQL sur Coolify seulement**. Ces règles prévalent sur les notes plus anciennes ci-dessous, notamment sur le périmètre « plugin WordPress » et le workflow de déploiement SSH.

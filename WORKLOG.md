@@ -1,5 +1,6 @@
 # Work log
 
+- 2026-12-10 10:30 EST | Taktak | taktak/preparation-postgres-coolify-20261210 (empilée sur #8) | PR ouverte, CI à lire | Revérification : main et #8 inchangés, aucune décision de Matt, aucun original/export arrivé ; site public = avis statique, donc originaux via sauvegarde cPanel. Préparé : inventaire hors ligne de sauvegarde SQL, pré-vérification PostgreSQL lecture seule, plan de migration, fiche Coolify | Bloqué : sauvegarde cPanel, Coolify, paiement, accord de fusion
 - 2026-12-10 02:50 EST | Taktak | taktak/regles-postgres-sans-wordpress-20261210 | PR ouverte, CI à lire | Règles propriétaire appliquées : workflow de déploiement WordPress retiré, garde PostgreSQL-seulement / sans MongoDB / sans WordPress ajouté à npm test, relève dans les 5 docs | Bloqué : originaux du site (réseau), export WooCommerce, app + PostgreSQL Coolify, scope TAKATAK-V1
 - 2026-11-07 | Codex — ChatGPT Work | codex/sequential-release-20261107 | source prepared; CI/merge receipt pending | Sequentially reconcile KLEAN and optional transition notice, protect commerce requests, validate source and existing public notice | Verify PR/main PHP matrix and signed final receipt; WordPress migration remains blocked in #4
 
