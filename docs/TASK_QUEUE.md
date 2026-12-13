@@ -1,3 +1,27 @@
+## Contrôle d'accès — 2026-12-13 11:14 HNE — session ChatGPT (lecture seule)
+
+### Dépôt demandé : accès non rétabli
+- Compte GitHub actuellement authentifié : `takatakca` (ID numérique 206367746).
+- `get_repo(mwb-resto/miel-aissa)` : HTTP 404 Not Found.
+- `fetch_pr(mwb-resto/miel-aissa, #1)` : HTTP 404 Not Found.
+- `fetch_commit(mwb-resto/miel-aissa, 2a7a98a)` : HTTP 404 / SHA introuvable.
+- Liste des dépôts accessibles filtrée sur le propriétaire `mwb-resto` : zéro dépôt. Recherche GitHub des dépôts `miel-aissa` : zéro résultat.
+- Le dépôt accessible ici reste `takatakca/MIELAISSA.CA`, qui est un dépôt distinct. Dans celui-ci, PR #1 répond 404 et le commit abrégé `2a7a98a` n'existe pas. Il ne faut pas y appliquer les changements de la PR #1 demandée ni supposer que les deux dépôts sont interchangeables.
+- État du dépôt accessible : `main` = `9e5319ec59606fe52d0eca6b5ee07e18a7ed0404`; PR #10 ouverte, non fusionnée, branche `taktak/releve-20261212-reference-mobile`, tête avant le présent ajout `8dadc719c60102b9cebc689ca785dfd5f9990a3b`, base `main`. PR #7 reste également ouverte. PR #10 est le support documentaire utilisé pour consigner ce contrôle; aucun changement de code ni traduction n'a été appliqué.
+
+### Google Drive : accès non disponible dans cette session
+- Découverte du connecteur `google-drive` : `DISABLED_BY_ADMIN`, politique `NOT_AVAILABLE`, `installed=false`.
+- Aucun outil Google Drive n'est exposé à cette session. Aucun document Drive lu, modifié ou synchronisé ici. Les notes historiques qui indiquent un accès Drive dans une autre session restent de l'historique et ne prouvent pas l'accès actuel.
+
+### Prochaine étape exacte
+1. Rétablir l'autorisation GitHub du compte connecté `takatakca` sur le dépôt exact `mwb-resto/miel-aissa` (invitation/collaboration ou connexion du bon compte GitHub). Après restauration, re-vérifier le dépôt, la PR #1, son HEAD et le commit `2a7a98a`; lire ses instructions et fichiers de langue avant toute édition.
+2. Laisser la PR #1 ouverte et poursuivre les traductions EN/ES sur sa branche existante; vérifier build/tests du dépôt cible et mettre à jour ses notes, sans fusionner.
+3. Demander à l'administrateur de rendre Google Drive disponible pour cette session, puis vérifier les documents avant toute écriture.
+
+Aucun merge, déploiement, achat, paiement, essai payant, signature, courriel, reset ou modification de données personnelles n'a été effectué. Aucun changement de code Miel Aissa n'a été fait faute d'accès au dépôt demandé.
+
+---
+
 ## Relève courante — 2026-12-12 14:15 EST — Taktak (Claude, reprise)
 
 **Revérifié à la source (14:08–14:15 EST) :**
