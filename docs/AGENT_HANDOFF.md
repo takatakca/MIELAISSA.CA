@@ -1,3 +1,26 @@
+## Point de contrôle — 2026-12-13 02:10 EST — Taktak (Claude)
+
+Revérifié en lecture seule à 01:05 puis à 02:10 HNE. **Rien n'a changé depuis le 2026-12-12 14:15**, sauf un contrôle public automatique de plus :
+- `main` = `9e5319ec`, inchangé. Santé publique planifiée #49067209118 (2026-12-13 04:33 UTC) : SUCCESS, mais c'est toujours l'avis de déménagement, pas une boutique.
+- PR #10 (documentation) : ouverte, sans conflit, CI verte, **aucun commentaire, aucune revue, aucune décision de Matt**.
+- GitHub : aucune PR, issue ou branche nouvelle. Drive (dossier Miel Aissa) : rien de nouveau, toujours aucune sauvegarde cPanel ni export WooCommerce.
+- Aucune limite affichée (API GitHub : quota restant 13 516).
+
+Rien n'a été fait qui demande Matt : aucune fusion, aucun déploiement, aucune base, aucun paiement, aucun courriel, aucun reset.
+
+**En attente de Matt :**
+1. Accord pour fusionner la PR #10.
+2. Confirmation de l'autorisation des fusions #8 et #9 du 2026-12-12.
+3. Sauvegarde cPanel MochaHost de mielaissa.ca.
+4. Accès Coolify et PostgreSQL.
+5. Décision sur le paiement.
+
+Note jumelle dans le Drive : Miel Aissa → 6. Site web, hébergement et serveur, « 2026-12-13 02h10 — MIELAISSA — Point de contrôle ».
+
+Signé : Taktak (Claude)
+
+---
+
 ## Relève courante — 2026-12-12 14:15 EST — Taktak (Claude, reprise)
 
 **Revérifié à la source (14:08–14:15 EST) :**
