@@ -34,10 +34,21 @@ ROLLBACK;
 SQL
 )" || { echo "ÉCHEC : connexion ou requête refusée (détail masqué pour ne pas exposer l'URL)." >&2; exit 5; }
 
-echo "$out"
-ver="$(sed -n 's/^server_version_num=//p' <<<"$out")"
-if [[ -n "$ver" && "$ver" -lt 150000 ]]; then
-  echo "AVERTISSEMENT : PostgreSQL < 15 ; viser 16 ou plus sur Coolify." >&2
+# Ne jamais publier une sortie brute du client (erreur, notice ou données inattendues).
+# Les cinq preuves doivent être présentes, uniques et dans l'ordre attendu.
+mapfile -t evidence <<< "$out"
+if [[ ${#evidence[@]} -ne 5 || ! ${evidence[0]} =~ ^server_version_num=([0-9]{6})$ ]]; then
+  echo "REFUS : preuve PostgreSQL incomplète ou ambiguë." >&2
+  exit 6
 fi
-grep -q '^encoding=UTF8$' <<<"$out" || echo "AVERTISSEMENT : encodage non UTF8." >&2
+ver="${BASH_REMATCH[1]}"
+if [[ ! ${evidence[1]} =~ ^database=.+$ || ${evidence[2]} != encoding=UTF8 || ${evidence[3]} != read_only_tx=on || ! ${evidence[4]} =~ ^user_tables=[0-9]+$ ]]; then
+  echo "REFUS : preuves base, UTF8, lecture seule ou inventaire invalides." >&2
+  exit 6
+fi
+if (( 10#$ver < 160000 )); then
+  echo "REFUS : PostgreSQL 16 ou plus requis." >&2
+  exit 7
+fi
+printf '%s\n' "server_version_num=$ver" "encoding=UTF8" "read_only_tx=on" "${evidence[4]}"
 echo "PASS : base PostgreSQL joignable, transaction en lecture seule, rien n'a été écrit."
