@@ -1,3 +1,9 @@
+## Contrôle de publication — 2026-12-13 11:14 HNE
+
+Aucune publication, migration ou opération production. L'accès au dépôt demandé `mwb-resto/miel-aissa` reste 404; ne pas déduire la cible ou publier depuis le dépôt voisin `takatakca/MIELAISSA.CA`. L'absence de Google Drive est indépendante : connecteur `DISABLED_BY_ADMIN` / `NOT_AVAILABLE`. PR #10 documentaire reste ouverte/non fusionnée. Prochaine étape : rétablir l'accès au dépôt exact et vérifier son pipeline avant toute modification ou publication. Aucun achat, paiement, essai payant, secret, signature ni email.
+
+---
+
 ## Relève courante — 2026-12-10 02:50 EST — Taktak
 
 **Règles propriétaire en vigueur (Taktak) :** aucun achat ; aucun envoi externe sans le oui de Matt, item par item ; LIVE seulement (rien de déclaré « fait » sans preuve en production) ; **aucun WordPress** ; **MongoDB interdit — PostgreSQL sur Coolify seulement**. Ces règles prévalent sur les notes plus anciennes ci-dessous, notamment sur le périmètre « plugin WordPress » et le workflow de déploiement SSH.
