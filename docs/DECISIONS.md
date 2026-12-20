@@ -1,3 +1,9 @@
+## Contrôle de périmètre — 2026-12-13 11:14 HNE
+
+Ne pas assimiler `mwb-resto/miel-aissa` à `takatakca/MIELAISSA.CA`. La première cible retourne 404 pour dépôt, PR #1 et SHA `2a7a98a`; le compte connecté `takatakca` ne voit aucun dépôt du propriétaire `mwb-resto`. Le second dépôt est accessible mais sa PR #1 et ce SHA n'y existent pas. Aucune traduction ne doit être copiée ou modifiée dans le dépôt voisin sans résolution explicite de l'identité du dépôt cible. Google Drive reste désactivé par l'administrateur dans cette session. Aucun merge n'est effectué.
+
+---
+
 ## Relève courante — 2026-12-10 02:50 EST — Taktak
 
 **Règles propriétaire en vigueur (Taktak) :** aucun achat ; aucun envoi externe sans le oui de Matt, item par item ; LIVE seulement (rien de déclaré « fait » sans preuve en production) ; **aucun WordPress** ; **MongoDB interdit — PostgreSQL sur Coolify seulement**. Ces règles prévalent sur les notes plus anciennes ci-dessous, notamment sur le périmètre « plugin WordPress » et le workflow de déploiement SSH.

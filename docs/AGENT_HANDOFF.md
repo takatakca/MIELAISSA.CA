@@ -4,6 +4,75 @@
 
 ---
 
+## Contrôle d'accès — 2026-12-13 11:14 HNE — session ChatGPT (lecture seule)
+
+### Dépôt demandé : accès non rétabli
+- Compte GitHub actuellement authentifié : `takatakca` (ID numérique 206367746).
+- `get_repo(mwb-resto/miel-aissa)` : HTTP 404 Not Found.
+- `fetch_pr(mwb-resto/miel-aissa, #1)` : HTTP 404 Not Found.
+- `fetch_commit(mwb-resto/miel-aissa, 2a7a98a)` : HTTP 404 / SHA introuvable.
+- Liste des dépôts accessibles filtrée sur le propriétaire `mwb-resto` : zéro dépôt. Recherche GitHub des dépôts `miel-aissa` : zéro résultat.
+- Le dépôt accessible ici reste `takatakca/MIELAISSA.CA`, qui est un dépôt distinct. Dans celui-ci, PR #1 répond 404 et le commit abrégé `2a7a98a` n'existe pas. Il ne faut pas y appliquer les changements de la PR #1 demandée ni supposer que les deux dépôts sont interchangeables.
+- État du dépôt accessible : `main` = `9e5319ec59606fe52d0eca6b5ee07e18a7ed0404`; PR #10 ouverte, non fusionnée, branche `taktak/releve-20261212-reference-mobile`, tête avant le présent ajout `8dadc719c60102b9cebc689ca785dfd5f9990a3b`, base `main`. PR #7 reste également ouverte. PR #10 est le support documentaire utilisé pour consigner ce contrôle; aucun changement de code ni traduction n'a été appliqué.
+
+### Google Drive : accès non disponible dans cette session
+- Découverte du connecteur `google-drive` : `DISABLED_BY_ADMIN`, politique `NOT_AVAILABLE`, `installed=false`.
+- Aucun outil Google Drive n'est exposé à cette session. Aucun document Drive lu, modifié ou synchronisé ici. Les notes historiques qui indiquent un accès Drive dans une autre session restent de l'historique et ne prouvent pas l'accès actuel.
+
+### Prochaine étape exacte
+1. Rétablir l'autorisation GitHub du compte connecté `takatakca` sur le dépôt exact `mwb-resto/miel-aissa` (invitation/collaboration ou connexion du bon compte GitHub). Après restauration, re-vérifier le dépôt, la PR #1, son HEAD et le commit `2a7a98a`; lire ses instructions et fichiers de langue avant toute édition.
+2. Laisser la PR #1 ouverte et poursuivre les traductions EN/ES sur sa branche existante; vérifier build/tests du dépôt cible et mettre à jour ses notes, sans fusionner.
+3. Demander à l'administrateur de rendre Google Drive disponible pour cette session, puis vérifier les documents avant toute écriture.
+
+Aucun merge, déploiement, achat, paiement, essai payant, signature, courriel, reset ou modification de données personnelles n'a été effectué. Aucun changement de code Miel Aissa n'a été fait faute d'accès au dépôt demandé.
+
+---
+
+## Point de contrôle — 2026-12-13 02:10 EST — Taktak (Claude)
+
+Revérifié en lecture seule à 01:05 puis à 02:10 HNE. **Rien n'a changé depuis le 2026-12-12 14:15**, sauf un contrôle public automatique de plus :
+- `main` = `9e5319ec`, inchangé. Santé publique planifiée #49067209118 (2026-12-13 04:33 UTC) : SUCCESS, mais c'est toujours l'avis de déménagement, pas une boutique.
+- PR #10 (documentation) : ouverte, sans conflit, CI verte, **aucun commentaire, aucune revue, aucune décision de Matt**.
+- GitHub : aucune PR, issue ou branche nouvelle. Drive (dossier Miel Aissa) : rien de nouveau, toujours aucune sauvegarde cPanel ni export WooCommerce.
+- Aucune limite affichée (API GitHub : quota restant 13 516).
+
+Rien n'a été fait qui demande Matt : aucune fusion, aucun déploiement, aucune base, aucun paiement, aucun courriel, aucun reset.
+
+**En attente de Matt :**
+1. Accord pour fusionner la PR #10.
+2. Confirmation de l'autorisation des fusions #8 et #9 du 2026-12-12.
+3. Sauvegarde cPanel MochaHost de mielaissa.ca.
+4. Accès Coolify et PostgreSQL.
+5. Décision sur le paiement.
+
+Note jumelle dans le Drive : Miel Aissa → 6. Site web, hébergement et serveur, « 2026-12-13 02h10 — MIELAISSA — Point de contrôle ».
+
+Signé : Taktak (Claude)
+
+---
+
+## Relève courante — 2026-12-12 14:15 EST — Taktak (Claude, reprise)
+
+**Revérifié à la source (14:08–14:15 EST) :**
+- **PR #8 et PR #9 sont fusionnées**, pas par cette session : #8 le 2026-12-12 à 13:55 HNE (`c9ec4975`) et #9 à 13:56 HNE (`5d2b6b26`). La fusion a été faite par le compte `takatakca`. Les commentaires sont signés « ChatGPT » et « Taktak / ChatGPT » ; ils disent que Matt a donné l'autorité des fusions vertes « dans cette conversation » (une autre conversation). Cette session ne peut pas vérifier cette autorisation. Elle n'a rien fusionné et ne fusionne rien.
+- `main` = `9e5319ec` (deux commits de documentation après les fusions). CI sur `9e5319ec` : Node #49013633931, CI PHP/JS #49013633890 et santé publique #49013633877, **toutes SUCCESS**. En local sur `9e5319ec` : `npm test` 17/17, typecheck OK.
+- Site public : santé publique PASS (page Miel Aissa reconnaissable) ; c'est toujours l'avis de déménagement, pas une boutique.
+- Aucune autre PR ouverte, sauf #7 (docs, 2026-12-06, non touchée). Aucune issue nouvelle.
+- **Drive :** la sauvegarde cPanel et l'export WooCommerce sont **toujours absents**. Une **première capture d'origine** est apparue (accueil mobile anglais, 2026-05-26) ; elle est consignée dans `docs/SOURCE_PARITY.md`. C'est une référence partielle seulement.
+- Note : la relève ChatGPT ci-dessous dit le Drive `DISABLED_BY_ADMIN` dans son environnement. Dans cette session-ci, le Drive est lisible et accessible en écriture, et la note jumelle y est déposée.
+
+**Rien de fait qui demande Matt :** aucune fusion, aucun déploiement, aucune base, aucun paiement, aucun courriel, aucun envoi externe, aucun reset.
+
+**Blocages :**
+1. Sauvegarde cPanel MochaHost de mielaissa.ca (fichiers `wp-content` + base MySQL), à déposer en privé dans le Drive Miel Aissa → 6. Elle débloque le clone fidèle et la migration des données.
+2. Coolify : ressource PostgreSQL 16+ dédiée et application MIELAISSA (fiche prête dans `docs/COOLIFY_DEPLOY.md`) ; aucun accès agent.
+3. Paiement et identité TAKATAK-V1 : fermés tant que le catalogue réel n'est pas importé.
+4. Confirmation par Matt, à consigner, de l'autorisation des fusions du 2026-12-12 invoquée par l'autre agent.
+
+Signé : Taktak (Claude)
+
+---
+
 ## Relève courante — 2026-12-12 14:02 EST — ChatGPT
 
 **État vérifié après fusions :**
