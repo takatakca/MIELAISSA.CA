@@ -1,3 +1,7 @@
+## 2026-12-14 — garde de préflight proposé (PR #11, non fusionnée)
+
+Le script candidat exige PostgreSQL 16+, UTF8, read_only_tx=on et cinq lignes de preuve complètes et uniques; il ne publie ni sortie brute ni nom de base. Les 13 cas psql simulés valident les refus et la redaction. Ce contrôle ne prouve pas l'identité du serveur Coolify, la sauvegarde ou la migration réelle. L'ancien comportement décrit ci-dessous est celui de main tant que la PR reste ouverte.
+
 # MIELAISSA — Migration des données vers PostgreSQL sur Coolify — PRÉPARATION
 
 Signé : Taktak — 2026-12-10. **Préparation seulement : aucune base créée, aucune migration appliquée, aucun accès source ou cible confirmé.**

@@ -1,3 +1,9 @@
+## Relève indépendante — 2026-12-14
+
+2026-12-14 — Succession FESTI-ICE → MIELAISSA (Chat GPT-6.2). FESTI-ICE checkpoint récent 13:29:55Z et PR #5 réservée, Cake Concierge et Taxi Chambly également actifs récemment; MIELAISSA choisi sur absence de claim récent observable, sans certitude globale. Main 9e5319ec59606fe52d0eca6b5ee07e18a7ed0404 : CI Node 49013633931, PHP/JS 49013633890 et public-health 49013633877 SUCCESS; dernier schedule visible 49207886147 SUCCESS, uniquement notice HTML. Web lecteur racine copie crawled last week: avis déménagement, www et /api/health inaccessibles. Aucun SHA HTTP frais. Recherche Drive ciblée backup/SQL/export: aucun artefact authentique trouvé. Correctif préflight sur branche séparée PR #11 : code 3c849920ec37078c6a98187194f90fa97a6dfebd, blob 3b4537d1c49c0ec654b7ab0fec4409c22e077c70 identique au script local testé (13/13 cas psql simulé, bash -n OK); tests ajoutés 4fa1eac12b90c6bc919badbfd55f64cf0da0f657. Exige PG16+, UTF8, cinq preuves uniques ordonnées, read_only_tx=on, compteur valide, masque sortie brute et nom de base. CI PR 49299373369 et 49299373382 en cours au contrôle, pas PASS affirmé. Aucune DB réelle connectée, aucun déploiement, merge, achat, reset, logout, courriel ou envoi externe. Prochain pas: CI exacte/revue, sauvegarde source cPanel restaurable et export réel, cible Coolify PG16+ autorisée, fidélité et flux TAKATAK/paiement/SEO/QA LIVE. SITE_RELEASE_PUBLIC reste fermé. Non certifié LIVE.
+
+---
+
 ## Contrôle d'accès — 2026-12-13 11:14 HNE — session ChatGPT (lecture seule)
 
 ### Dépôt demandé : accès non rétabli
