@@ -1,5 +1,7 @@
 # Work log
 
+- 2026-12-20 | Claude (Taktak) | taktak/next-16-5-3-audit-fix-20261220 | done, no PR | next 16.5.3 clears critical Next.js audit finding; typecheck, 30/30, build OK | Matt's YES for PR; remaining postcss/css-what findings
+
 - 2026-12-14 | GPT-6.2 @ Chat | audit/pg-preflight-fail-closed-20261214 → PR #11 | blocked LIVE; code and 13 mock checks done, CI pending | FESTI-ICE concurrence évitée; garde PG16/UTF8/read-only complet, sortie masquée | CI exacte, revue, sauvegarde source et Coolify autorisé; aucun déploiement
 
 - 2026-12-13 11:14 HNE | ChatGPT | taktak/releve-20261212-reference-mobile → PR #10 | contrôle d'accès terminé, blocage externe | Vérification directe : mwb-resto/miel-aissa, PR #1 et commit 2a7a98a tous inaccessibles (404/commit introuvable), propriétaire mwb-resto absent des dépôts visibles; compte connecté takatakca. Le dépôt accessible takatakca/MIELAISSA.CA est distinct; PR #10 branchée sur main 9e5319ec reste ouverte/non fusionnée. Drive DISABLED_BY_ADMIN / NOT_AVAILABLE, aucun outil Drive. Aucun code/traduction, aucun merge/paiement/courriel. | prochaine étape : rétablir l'accès GitHub au dépôt exact puis reprendre EN/ES sur la branche PR #1; admin doit réactiver Drive
