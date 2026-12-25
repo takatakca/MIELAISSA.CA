@@ -1,6 +1,16 @@
 /** Offline review only. Never imports identities, orders, medical copy or secrets. */
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { resolve } from "node:path";
+const NAMED = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
+// L'API WooCommerce renvoie les textes avec des entités HTML (&amp;, &#8217;).
+function decodeEntities(text) {
+  return text.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (entity, code) => {
+    if (code[0] !== "#") return NAMED[code] ?? entity;
+    const hex = code[1] === "x" || code[1] === "X";
+    const point = Number.parseInt(code.slice(hex ? 2 : 1), hex ? 16 : 10);
+    return point <= 0x10ffff ? String.fromCodePoint(point) : entity;
+  });
+}
 export function normalizeCatalogue(input) {
   if (!Array.isArray(input) || input.length > 10000)
     throw Error("Expected <=10000 public product records");
@@ -28,7 +38,7 @@ export function normalizeCatalogue(input) {
         !u.pathname.startsWith("/wp-content/uploads/")
       )
         throw Error("Unapproved media URL");
-      return { source: u.href, alt: String(i.alt || "").slice(0, 500) };
+      return { source: u.href, alt: decodeEntities(String(i.alt || "")).slice(0, 500) };
     });
     const rawPrice = p.price ?? null;
     if (
@@ -39,7 +49,7 @@ export function normalizeCatalogue(input) {
     return {
       sourceId: p.id,
       slug: p.slug,
-      name: p.name.slice(0, 500),
+      name: decodeEntities(p.name).slice(0, 500),
       type: p.type || "unknown",
       currency: "UNCONFIRMED",
       priceDecimal: rawPrice,
@@ -52,8 +62,10 @@ export function normalizeCatalogue(input) {
         ? p.variations.filter(Number.isInteger)
         : [],
       attributes: (p.attributes || []).map((a) => ({
-        name: String(a.name || "").slice(0, 100),
-        options: Array.isArray(a.options) ? a.options.map(String) : [],
+        name: decodeEntities(String(a.name || "")).slice(0, 100),
+        options: Array.isArray(a.options)
+          ? a.options.map((o) => decodeEntities(String(o)))
+          : [],
       })),
       images: urls,
       publishReady: false,
