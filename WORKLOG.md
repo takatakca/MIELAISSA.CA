@@ -1,5 +1,7 @@
 # Work log
 
+- 2026-12-26 | Codex | codex/verify-node-revision-20261226 | suite #12 | révision de compilation vérifiée par les tests locaux, contrôle du conteneur en CI | aucune publication, avis de transfert sur le domaine
+
 - 2026-12-25 | Claude Sonnet 5.6 lane C2 | claude/catalogue-html-entities | done | import-catalog : entités HTML décodées (noms, alt, attributs), test | fusion après CI verte ; aucun déploiement
 - 2026-12-14 | GPT-6.2 @ Chat | audit/pg-preflight-fail-closed-20261214 → PR #11 | blocked LIVE; code and 13 mock checks done, CI pending | FESTI-ICE concurrence évitée; garde PG16/UTF8/read-only complet, sortie masquée | CI exacte, revue, sauvegarde source et Coolify autorisé; aucun déploiement
 

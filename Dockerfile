@@ -4,6 +4,7 @@ ENV NEXT_TELEMETRY_DISABLED=1
 COPY package.json package-lock.json ./
 RUN npm ci --ignore-scripts
 COPY . .
+ARG SOURCE_COMMIT
 RUN npm run build
 FROM node:22-bookworm-slim AS runtime
 WORKDIR /app

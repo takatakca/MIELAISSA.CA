@@ -79,7 +79,20 @@ for (const width of [390, 1440])
 test("backend stays closed, old locale redirects, noindex and unknown routes", async ({
   request,
 }) => {
-  expect((await request.get("/api/health")).status()).toBe(200);
+  const health = await request.get("/api/health");
+  expect(health.status()).toBe(200);
+  expect(health.headers()["cache-control"]).toContain("no-store");
+  const status = await health.json();
+  expect(status).toMatchObject({
+    ok: true,
+    application: "mielaissa-node",
+    mode: "migration-preview",
+    checkout: "not_configured",
+  });
+  if (process.env.EXPECTED_BUILD_SHA) {
+    expect(status.revisionSource).toBe("build");
+    expect(status.revision).toBe(process.env.EXPECTED_BUILD_SHA);
+  }
   const payment = await request.post("/api/checkout", {
     data: { amount: 1, customer: "forged", paid: true },
   });

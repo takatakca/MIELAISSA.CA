@@ -22,14 +22,19 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm test
       - run: npm run typecheck
-      - run: npm run build
+      - name: Build the exact checked-out revision
+        run: |
+          source_commit="$(git rev-parse --verify HEAD)"
+          test "$source_commit" = "$GITHUB_SHA"
+          SOURCE_COMMIT="$source_commit" npm run build
       - run: npx playwright install --with-deps chromium
       - name: Browser flow against the compiled Node application
         run: |
-          PORT=4180 node .next/standalone/server.js &
+          # A stale runtime setting must never override the compiled revision.
+          RELEASE_SHA=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa PORT=4180 node .next/standalone/server.js &
           cp -r .next/static .next/standalone/.next/
           cp -r public .next/standalone/
-          CHROMIUM_PATH="$(find "$HOME/.cache/ms-playwright" -type f -path '*/chrome-linux64/chrome' | head -1)" PLAYWRIGHT_EXISTING_SERVER=1 npm run test:browser
+          EXPECTED_BUILD_SHA="$GITHUB_SHA" CHROMIUM_PATH="$(find "$HOME/.cache/ms-playwright" -type f -path '*/chrome-linux64/chrome' | head -1)" PLAYWRIGHT_EXISTING_SERVER=1 npm run test:browser
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -45,3 +50,45 @@ jobs:
         with:
           name: mielaissa-node-preview
           path: mielaissa-node-preview.tar.gz
+
+  image-revision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      EXPECTED_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.EXPECTED_SHA }}
+          persist-credentials: false
+      - name: Verify the Docker build on the exact source commit, without publishing
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+          docker build --build-arg SOURCE_COMMIT="$EXPECTED_SHA" -t mielaissa-check .
+          container="$(docker run -d --network none -e RELEASE_SHA=bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb mielaissa-check)"
+          docker exec -i -e EXPECTED_SHA="$EXPECTED_SHA" "$container" node --input-type=module <<'JS'
+          import assert from "node:assert/strict";
+          import { setTimeout as wait } from "node:timers/promises";
+          let response;
+          for (let i = 0; i < 30; i++) {
+            try {
+              response = await fetch("http://127.0.0.1:3000/api/health", {
+                redirect: "error", signal: AbortSignal.timeout(2000),
+              });
+              break;
+            } catch {
+              await wait(1000);
+            }
+          }
+          assert.equal(response?.status, 200);
+          const health = await response.json();
+          assert.equal(health.application, "mielaissa-node");
+          assert.equal(health.ok, true);
+          assert.equal(health.revisionSource, "build");
+          assert.equal(health.revision, process.env.EXPECTED_SHA);
+          assert.equal(health.mode, "migration-preview");
+          assert.equal(health.checkout, "not_configured");
+          console.log("Verified preview image revision", health.revision);
+          JS

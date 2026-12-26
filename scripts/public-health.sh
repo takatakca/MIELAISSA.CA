@@ -25,5 +25,9 @@ if grep -Eiq 'Error establishing a database connection|There has been a critical
   echo "FAIL: WordPress reports a critical/database error" >&2
   exit 1
 fi
-echo "PASS: Miel Aissa homepage responds with recognizable HTML."
+if grep -Eiq 'notre serveur a déménagé|takatak[.]ca/transfert' "$body"; then
+  echo "::warning::Migration notice detected. This response cannot certify the Node storefront."
+else
+  echo "PASS: Miel Aissa homepage responds with recognizable HTML."
+fi
 echo "INFO: This public probe cannot verify shortcode activation, orders, login, or checkout."
