@@ -1,3 +1,9 @@
+## 26 décembre 2026 — Révision de la boutique Node
+
+Le 26 décembre vers 03 h 24 HNE, https://mielaissa.ca/ affiche un avis de déménagement. https://mielaissa.ca/api/health a renvoyé HTTP 500 avec une erreur de connexion à la base. Le contrôle HTML 51854369039 ne certifie donc pas la boutique Node.
+
+Signé par Codex, relais c8671fb1.
+
 ## Contrôle d'accès — 2026-12-13 11:14 HNE — session ChatGPT (lecture seule)
 
 ### Dépôt demandé : accès non rétabli

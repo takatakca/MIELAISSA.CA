@@ -1,3 +1,9 @@
+## 26 décembre 2026 — Révision de la boutique Node
+
+Le SHA incorporé au paquet prime sur la variable d’exécution. Seul `revisionSource=build` identifie la révision renseignée à la compilation. Une valeur de secours `runtime` sert au diagnostic. Un avis de transfert en HTML ne prouve pas qu’une boutique fonctionne.
+
+Signé par Codex, relais c8671fb1.
+
 ## Contrôle de périmètre — 2026-12-13 11:14 HNE
 
 Ne pas assimiler `mwb-resto/miel-aissa` à `takatakca/MIELAISSA.CA`. La première cible retourne 404 pour dépôt, PR #1 et SHA `2a7a98a`; le compte connecté `takatakca` ne voit aucun dépôt du propriétaire `mwb-resto`. Le second dépôt est accessible mais sa PR #1 et ce SHA n'y existent pas. Aucune traduction ne doit être copiée ou modifiée dans le dépôt voisin sans résolution explicite de l'identité du dépôt cible. Google Drive reste désactivé par l'administrateur dans cette session. Aucun merge n'est effectué.

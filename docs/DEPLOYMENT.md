@@ -1,3 +1,9 @@
+## 26 décembre 2026 — Révision de la boutique Node
+
+Construire le paquet depuis une révision Git connue en fournissant son SHA complet comme argument Docker `SOURCE_COMMIT`. Le contrôle CI exécute le conteneur sans réseau externe et vérifie la réponse de santé malgré une valeur d’exécution contradictoire. En production, comparer la réponse de l’hôte autorisé à ce même SHA et vérifier `revisionSource=build`. Le mode `migration-preview` ne certifie aucune transaction.
+
+Signé par Codex, relais c8671fb1.
+
 ## Contrôle de publication — 2026-12-13 11:14 HNE
 
 Aucune publication, migration ou opération production. L'accès au dépôt demandé `mwb-resto/miel-aissa` reste 404; ne pas déduire la cible ou publier depuis le dépôt voisin `takatakca/MIELAISSA.CA`. L'absence de Google Drive est indépendante : connecteur `DISABLED_BY_ADMIN` / `NOT_AVAILABLE`. PR #10 documentaire reste ouverte/non fusionnée. Prochaine étape : rétablir l'accès au dépôt exact et vérifier son pipeline avant toute modification ou publication. Aucun achat, paiement, essai payant, secret, signature ni email.

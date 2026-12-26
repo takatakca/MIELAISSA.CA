@@ -4,7 +4,15 @@ if (process.env.SITE_RELEASE_PUBLIC === "true") {
   throw new Error("Public build blocked: source-faithful MIELAISSA conversion is incomplete; editorial prototype rejected by owner.");
 }
 
+// Next inlines this value into the standalone bundle. Never include arbitrary
+// build environment values in the public health response.
+const sourceCommit = process.env.SOURCE_COMMIT || "";
+if (sourceCommit && !/^[0-9a-f]{40}$/i.test(sourceCommit)) {
+  throw new Error("SOURCE_COMMIT must be a full Git commit SHA");
+}
+
 const config = {
+  env: { MIELAISSA_BUILD_SHA: sourceCommit.toLowerCase() },
   output: "standalone",
   allowedDevOrigins: ["127.0.0.1"],
   poweredByHeader: false,

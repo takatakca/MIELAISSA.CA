@@ -1,3 +1,9 @@
+## 26 décembre 2026 — Révision de la boutique Node
+
+Faire diagnostiquer la connexion à la base du site actuellement hébergé par son responsable, sans toucher aux données. Conserver le blocage de publication et les exigences de fidélité visuelle, de restauration et de validation commerciale. Pour une livraison autorisée, vérifier la provenance de la révision dans la réponse de santé.
+
+Signé par Codex, relais c8671fb1.
+
 ## Contrôle d'accès — 2026-12-13 11:14 HNE — session ChatGPT (lecture seule)
 
 ### Dépôt demandé : accès non rétabli
