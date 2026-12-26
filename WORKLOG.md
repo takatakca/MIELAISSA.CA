@@ -1,5 +1,7 @@
 # Work log
 
+- 2026-12-26 | Claude (lane Claude) | claude/next-security-20261226 → PR | done, non déployé | Next 16.2.10 → 16.5.3 (failles critiques RCE), postcss 8.5.35, cheerio 1.2.0 ; audit sans critique (restent 8 hautes, 1 modérée, chaîne cheerio). Local : check, types, 36 tests, build, 3 tests navigateur ; CI non lancée | redéployer toute instance Node
+
 - 2026-12-26 | Codex | codex/verify-node-revision-20261226 | suite #12 | révision de compilation vérifiée par les tests locaux, contrôle du conteneur en CI | aucune publication, avis de transfert sur le domaine
 
 - 2026-12-25 | Claude Sonnet 5.6 lane C2 | claude/catalogue-html-entities | done | import-catalog : entités HTML décodées (noms, alt, attributs), test | fusion après CI verte ; aucun déploiement
