@@ -1,3 +1,9 @@
+## 29 décembre 2026 — Vérification de la version publique
+
+Le contrôle de disponibilité HTML conserve son rôle. L’identité de la compilation exige deux lectures identiques du SHA complet de `main`, avec une réponse de santé intermédiaire sans redirection, non stockable et portant `revisionSource=build`.
+
+Signé Codex 812db71c.
+
 ## 26 décembre 2026 — Révision de la boutique Node
 
 Le SHA incorporé au paquet prime sur la variable d’exécution. Seul `revisionSource=build` identifie la révision renseignée à la compilation. Une valeur de secours `runtime` sert au diagnostic. Un avis de transfert en HTML ne prouve pas qu’une boutique fonctionne.

@@ -1,3 +1,9 @@
+## 29 décembre 2026 — Vérification de la version publique
+
+Faire diagnostiquer le HTTP 500 de la cible existante par son responsable. Après correction autorisée, exécuter `node scripts/node/verify-public-build.mjs` et rapprocher la preuve du journal de livraison. Conserver les exigences de fidélité et de restauration.
+
+Signé Codex 812db71c.
+
 ## 26 décembre 2026 — Révision de la boutique Node
 
 Faire diagnostiquer la connexion à la base du site actuellement hébergé par son responsable, sans toucher aux données. Conserver le blocage de publication et les exigences de fidélité visuelle, de restauration et de validation commerciale. Pour une livraison autorisée, vérifier la provenance de la révision dans la réponse de santé.
