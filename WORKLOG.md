@@ -1,6 +1,6 @@
 # Work log
 
-- 2026-12-30 | Claude (cloud) | claude/cheerio-devdep-20261230 (sans PR) | active | cheerio → devDependencies (outil de capture hors ligne) ; aucun déploiement | tests puis revue Taktak
+- 2026-12-30 | Claude (cloud) | claude/cheerio-devdep-20261230 (sans PR) | done, non déployé | cheerio → devDependencies ; npm audit --omit=dev : 0 (audit complet : 8 hautes, 1 modérée restantes, outil seulement) ; 49 tests Node, 3 navigateur, types, build, check.sh verts | revue Taktak ; corriger la chaîne cheerio quand une version sûre existe
 - 2026-12-26 | Claude (lane Claude) | claude/next-security-20261226 → PR | done, non déployé | Next 16.2.10 → 16.5.3 (failles critiques RCE), postcss 8.5.35, cheerio 1.2.0 ; audit sans critique (restent 8 hautes, 1 modérée, chaîne cheerio). Local : check, types, 36 tests, build, 3 tests navigateur ; CI non lancée | redéployer toute instance Node
 
 - 2026-12-26 | Codex | codex/verify-node-revision-20261226 | suite #12 | révision de compilation vérifiée par les tests locaux, contrôle du conteneur en CI | aucune publication, avis de transfert sur le domaine

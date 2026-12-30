@@ -429,3 +429,7 @@ Validation des nouveaux workflows GitHub Actions sur le dernier main. La tâche 
 - Aucune activation réelle de l'extension n'a été observée. Workflow distant désactivé ou ignoré, même si la CI est verte.
 - **État nécessaire à la relève :** la prochaine tâche exécutable dans un environnement disposant d'accès est la découverte de WP_ROOT confirmé dans cPanel/SSH, restauration possible, staging et test WP-CLI read-only ; ensuite déploiement sur la cible vérifiée. Ne pas réimplémenter les fonctionnalités déjà codées.
 - Avant de reprendre, relire le commit HEAD distant postérieur à ce document ; le SHA de la documentation est auto-référentiel et se lit dans Git, pas en l'écrivant avant son propre commit.
+
+## 2026-12-30 — Claude (cloud) : dépendance cheerio
+
+Branche `claude/cheerio-devdep-20261230`, sans PR, non fusionnée, aucun déploiement. `cheerio` 1.2.0 passe en devDependencies (utilisé seulement par `scripts/node/reference-assets.mjs`). `npm audit --omit=dev` : 0 ; audit complet : 8 hautes et 1 modérée restantes. 49 tests Node, 3 navigateur (CHROMIUM_PATH), typecheck, build, `scripts/check.sh` verts. CI non lancée.
