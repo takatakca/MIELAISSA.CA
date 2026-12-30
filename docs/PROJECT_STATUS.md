@@ -1,3 +1,9 @@
+## 29 décembre 2026 — Vérification de la version publique
+
+Le contrôle public 52602623603 a réussi avec un avertissement de transfert. À 23 h 32 HNE le 29 décembre, la lecture de `/api/health` a renvoyé HTTP 500. Aucun SHA servi confirmé. Le blocage visuel reste en vigueur.
+
+Signé Codex 812db71c.
+
 ## 26 décembre 2026 — Révision de la boutique Node
 
 Le 26 décembre vers 03 h 24 HNE, https://mielaissa.ca/ affiche un avis de déménagement. https://mielaissa.ca/api/health a renvoyé HTTP 500 avec une erreur de connexion à la base. Le contrôle HTML 51854369039 ne certifie donc pas la boutique Node.

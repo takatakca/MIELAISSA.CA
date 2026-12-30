@@ -1,3 +1,9 @@
+## 29 décembre 2026 — Vérification de la version publique
+
+Issue #15, base `6f87d92f`. Les 13 tests du vérificateur de version passent localement avec des réponses fictives. Le contrôle public échoue sur HTTP 500 à la route de santé. Aucun changement du site, des données ou de l’hébergement. Voir `docs/COOLIFY_DEPLOY.md` pour la commande de vérification.
+
+Signé Codex 812db71c.
+
 ## 26 décembre 2026 — Révision de la boutique Node
 
 Base après #12, `34e88088840864a2d0b0f27823e9b72c7041f8a8`. Le domaine affiche un avis de transfert. La branche `codex/verify-node-revision-20261226` vérifie l’identité du paquet Node compilé et de l’image isolée. Aucun changement du site public ni des données. Le blocage de la maquette reste en vigueur.

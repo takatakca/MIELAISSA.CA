@@ -1,3 +1,9 @@
+## 29 décembre 2026 — Vérification de la version publique
+
+Depuis la racine, avec Node 22 ou plus récent, exécuter `node scripts/node/verify-public-build.mjs`. Cette commande consulte la branche publique `main`, puis `https://mielaissa.ca/api/health`, puis `main` à nouveau en cas de concordance. Un échec donne un code de sortie non nul. Un succès confirme uniquement l’identité de la compilation. `preview: true` indique que la boutique reste en prévisualisation. Le contrôle ne valide ni les stocks, ni les commandes, ni les paiements.
+
+Signé Codex 812db71c.
+
 # MIELAISSA — Fiche de déploiement Coolify — PRÉPARATION
 
 Signé : Taktak — 2026-12-10. **Aucune application Coolify créée ou vérifiée par un agent ; aucun accès à coolify.takatak.ca depuis l'exécuteur de cette session ; DNS inchangé.**
